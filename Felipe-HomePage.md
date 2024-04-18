@@ -39,9 +39,9 @@
 
 * Snippet type <XXX> is not configured." after upgrading from CDH to CDP  - https://community.cloudera.com/t5/Customer/ERROR-quot-Snippet-type-lt-XXX-gt-is-not-configured-quot/ta-p/339707 
 
-Bundles
+## Bundles
 * "the trustAnchors parameter must be non-empty" - https://community.cloudera.com/t5/Internal/Cluster-Bundle-failing-with-error-quot-the-trustAnchors/ta-p/378971
 * Reports Manager Public Key Retrieval is not allowed  - https://community.cloudera.com/t5/Customer/Reports-Manager-is-not-able-to-start-with-error-Public-Key/ta-p/383014
 
-Navigator
+## Navigator
 * Host Templates is failing with "Unable to find com.cloudera.cmf.model.DbService with id xx" - https://community.cloudera.com/t5/Customer/Navigating-to-CM-gt-Host-Templates-is-failing-with-quot/ta-p/317583
