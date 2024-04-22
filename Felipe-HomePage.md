@@ -8,7 +8,7 @@
 * Error getting node err=node - https://community.cloudera.com/t5/Customer/Error-during-ECS-installation-where-the-nodes-are-not/ta-p/381804
 * used space of Longhorn volume is over 90% - https://community.cloudera.com/t5/In-Review/ECS-cluster-has-alerts-about-volumes-quot-The-actual-used/ta-p/384512
 * ECS Upgrade to 1.5.2 failing - https://community.cloudera.com/t5/Customer/Upgrade-to-ECS-1-5-2-is-failing/ta-p/382427
-
+* ECS Troubleshooting - https://github.com/fgutierrezz/cloudera/wiki/ECS-%E2%80%90-DS-%E2%80%90-Cloudera-Private-Cloud-Data-Services-Troubleshooting.
 
 ## CM 
 * Icon does not dissapear "client configuration deployed" - https://community.cloudera.com/t5/Customer/Icon-does-not-dissapear-quot-client-configuration-deployed/ta-p/323611
