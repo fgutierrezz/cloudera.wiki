@@ -21,20 +21,29 @@ Besides asking above questions, you can ask for below outputs to dig further int
 `# kubectl get pods -A -o wide --kubeconfig /etc/rancher/rke2/rke2.yaml > /tmp/pods_status_all.txt`
 
 `# echo "+++PODS cdp+++" >> /tmp/pods_status.txt`
+
 `# kubectl -n cdp get pods --kubeconfig /etc/rancher/rke2/rke2.yaml >> /tmp/pods_status.txt`
+
 `# echo "+++PODS kubernetes-dashboard+++" >> /tmp/pods_status.txt`
+
 `# kubectl -n kubernetes-dashboard get pods >> /tmp/pods.txt`
+
 `# echo "+++EVENTS +++" >> /tmp/pods_status_all.txt`
+
 `# kubectl get event -n kubernetes-dashboard >> /tmp/pods.txt`
+
 `# kubectl get pods -A | grep -vai 'running' | grep -vai 'completed'`
 
 If see any issue with an specific pod collect .
 `# kubectl logs <POD_NAME> -n <Namespace> --all-containers=true`
+
 `# kubectl describe pod <POD_NAME> -n <Namespace>`
+
 `# kubectl get events -n <Namespace>`
 
 Analyzing the above outputs requires K8s knowledge to identify a root cause. The idea is to analyze only the pods that are not in running or completed state. 
 `# kubectl describe and`
+
 `# kubectl log pod `
 
 In order to find out what’s wrong on that pod. The “kubectl get events” output will also help to correlate the messages.
@@ -56,12 +65,14 @@ ECS Installation Requirements
 ECS Version 1.5.3 - [https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.](https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/cdppvc-installation-ecs.pdf)[3/installation-ecs/cdppvc-installation-ecs.pdf](https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/cdppvc-installation-ecs.pdf)
 
 ## Hardware Requirements for ECS 1.5.0
-    • At least 300GB are needed in /var/lib
-    • When observing network issues, you may need to validate firewalld is not running . 
-    • When specifying subnet CIDR ranges specify “/20” or “/16” size, we have seen that using “/24” will not work. 
+![Requirements ECS 1.5.0](https://github.com/fgutierrezz/cloudera/blob/main/4.jpg)
+*  At least 300GB are needed in /var/lib
+*  When observing network issues, you may need to validate firewalld is not running . 
+*  When specifying subnet CIDR ranges specify “/20” or “/16” size, we have seen that using “/24” will not work. 
+
 Ref: 
-https://docs.rke2.io/known_issues
-https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/topics/cdppvc-installation-ecs-hardware-requirements.html
+[Known issues rke2](https://docs.rke2.io/known_issues)
+[HW requirements](https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/topics/cdppvc-installation-ecs-hardware-requirements.html)
 
 ## Compatibility 
 Click on “CDP Private Cloud Data Services” to obtain the compatibility between Runtime + ClouderaManager + ECS version 
@@ -118,7 +129,7 @@ Look at the longhorn-manager-* pod logs, especially for a node that may be hosti
 ## Collect a Longhorn Bundle - 
 Can be obtained from the UI from 
 LonghornUI > bottom link "Generate Support Bundle".
-
+![Longhorn Bundle](https://github.com/fgutierrezz/cloudera/blob/main/5.jpg)
 [https://www.suse.com/support/kb/doc/?id=000020145](https://www.suse.com/support/kb/doc/?id=000020145)
 
 ## Upgrade Issues
