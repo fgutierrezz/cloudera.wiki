@@ -6,7 +6,7 @@ Identify if it’s an ECS issue
 There are several components involved in Private Cloud that can work together with ECS cluster however are not part of ECS , it’s important to know which components is affected since are worked by different Pillars. You may find a quick reference in the following table: 
 
 While opening CDP Management Console(ECS) you will have a look of the different components and can be used in ECS Cluster.  Some of the following components are not directly related to ECS ( like CDE/CML/CDW ) . 
-
+![](https://github.com/fgutierrezz/cloudera/blob/main/1.jpg)
 ## ECS Overview 
 What is CDP Data Services (aka ECS)
 
@@ -59,10 +59,12 @@ What is Different
     • Master Node will have ECS SERVER 
     • Worker node will have ECS AGENT 
 
-## ECS Installation 
-https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/topics/cdppvc-ecs-install.html
-ECS Installation Requirements 
-ECS Version 1.5.3 - [https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.](https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/cdppvc-installation-ecs.pdf)[3/installation-ecs/cdppvc-installation-ecs.pdf](https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/cdppvc-installation-ecs.pdf)
+## ECS Installation Requirements
+[ECS 1.5.0 Installation](https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/topics/cdppvc-ecs-install.html)
+
+[ECS 1.5.3](https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.3/installation-ecs/cdppvc-installation-ecs.pdf)
+
+[Requirements for ECS 1.5.0](https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/topics/cdppvc-installation-software-support-matrix-base-and-ds-ecs.html)
 
 ## Hardware Requirements for ECS 1.5.0
 ![Requirements ECS 1.5.0](https://github.com/fgutierrezz/cloudera/blob/main/4.jpg)
@@ -112,7 +114,7 @@ ECS 1.5.3 - [https://docs.cloudera.com/management-console/1.5.](https://docs.clo
 
 https://docs.rke2.io/known_issues
 
-Requirements for ECS 1.5.0 - https://docs.cloudera.com/cdp-private-cloud-data-services/1.5.0/installation-ecs/topics/cdppvc-installation-software-support-matrix-base-and-ds-ecs.html
+
 
 ## Longhorn issues
 You may want to collect the following logs from longhorn . 
